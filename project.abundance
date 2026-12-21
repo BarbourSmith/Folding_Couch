@@ -1,13 +1,98 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "id-1",
-    "name": "Folding_Couch",
-    "topLevel": true,
-    "allAtoms": [],
-    "allConnectors": [],
-    "unitsKey": "MM",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "id-1",
+  "name": "Folding_Couch",
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-2",
+      "ioValues": [
+        {
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.2262,
+      "y": 0.485,
+      "uniqueID": "id-4",
+      "name": "References",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Import",
+          "x": 0.33,
+          "y": 0.6403,
+          "uniqueID": "id-10",
+          "fileName": "IMG_1721.PNG",
+          "name": "Import",
+          "type": "PNG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Folding_Couch",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.4603,
+          "y": 0.7276,
+          "uniqueID": "id-12",
+          "fileName": "IMG_1719.PNG",
+          "name": "Import",
+          "type": "PNG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Folding_Couch",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.5959,
+          "y": 0.7308,
+          "uniqueID": "id-14",
+          "fileName": "IMG_1718.PNG",
+          "name": "Import",
+          "type": "PNG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Folding_Couch",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-6",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Import",
+          "x": 0.2216,
+          "y": 0.6306,
+          "uniqueID": "id-8",
+          "fileName": "IMG_1720.PNG",
+          "name": "Import",
+          "type": "PNG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Folding_Couch",
+          "SVGwidth": 10
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1
+    }
+  ],
+  "allConnectors": [],
+  "unitsKey": "MM",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }
