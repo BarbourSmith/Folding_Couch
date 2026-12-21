@@ -11,5 +11,53 @@
 
 
 
- 
+ # Folding Couch: 1970s Czechoslovak convertible sofa bed
+
+A CNC-cut reproduction of the convertible sofa bed by Opp Drevovyroba (Czechoslovakia, 1970s) shown in this project's reference photos. The back folds forward on two pivot bolts. Sitting, each arm bracket rests on a wooden stop knob. Folded flat, the back cushion extends the seat into a 1944 x 1309 mm bed, and each armrest becomes a leg standing on the floor.
+
+## Back_Angle slider
+- **0** = sitting, as photographed. **113.3** = bed: the back lies flat at seat height and the armrest feet touch the floor.
+- The back, both side brackets, the armrests and the back cushion turn together about the pivot bolts, 299 mm behind the front of the frame and 188 mm above the floor.
+
+## Main dimensions (mm)
+| | |
+|---|---|
+| Length between end panels | 1980 (2028 over the arm hardware) |
+| Frame depth | 840 (865 to the back of the seat cushions) |
+| Height to top of back | about 815 |
+| Seat height, top of cushion | 401 |
+| Bed, unfolded | 1944 x 1309, surface about 405 high |
+
+## How it was measured
+The photos were solved together as a photogrammetry problem: 47 matched points (end panel corners, feet, pivot bolts, stop knob, bracket screws) gave the three camera positions and the frame's proportions to 0.9 px RMS. The scale comes from dealer listings for this model (204 cm wide over the arms, 84 cm deep, 195 x 128 cm bed), which the solved proportions match within about 1%. The seller's video (justchairs.eu) confirmed the fold. The bracket outline was traced from the side photo, corrected for perspective, and rebuilt from straight edges, round ends and 80 mm arcs. Projected back through the solved side camera, the finished model lands within 1.4 px of the photo.
+
+## CNC-cut parts: 18 mm (3/4 in) Baltic birch plywood, 2 sheets of 4 x 8 ft
+| Part | Qty | Size (mm) |
+|---|---|---|
+| End Panel (V-bottom side) | 2 | 840 x 204 |
+| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 |
+| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 |
+| Seat Rail (front and back) | 2 | 1944 x 43 |
+| Rail Cleat | 2 | 1944 x 80 |
+| End Cleat | 2 | 644 x 43 |
+| Seat Deck | 1 | 1944 x 804 |
+| Back Board | 1 | 1944 x 405 |
+| Back Rib | 2 | 405 x 77 |
+
+Cut files: the Gcode atom writes Maslow G-code for each sheet (1/4 in bit, 3 passes). The Export atom writes the nested layout as SVG (96 dpi) for other CAM software. Plywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.
+
+## Purchased parts
+The bill of materials lists every purchased part with a source and price (checked December 2026, about $506 before plywood, shipping and tax): four 10 in tapered legs with top plates, two pivot sets (5/16-18 x 2 in carriage bolt, washer, nylon lock nut), a 1-1/4 in oak dowel for the two stop knobs, brass #10 oval-head screws for the brackets, #8 wood screws, wood glue, HD36 foam (a 4 in half sheet makes the three seat cushions, a 2 in half sheet the back), Dacron wrap, 8 yards of 54 in upholstery fabric, three zippers and staples.
+
+## Assembly
+1. Glue and screw the rail cleats inside the front and back rails and the end cleats inside the end panels. Screw the rails between the end panels, then glue and screw the deck onto the cleats.
+2. Laminate each armrest from two layers, round the edges, and glue and screw it onto its bracket's arm. Stain the brackets, armrests and knobs walnut. Finish everything with clear lacquer.
+3. Screw each back rib to the inside of its bracket with three brass oval-head screws through the bracket's holes, then screw the back board between the ribs. Wrap the board in foam and Dacron and staple the fabric to it.
+4. Bolt each bracket to the outside of its end panel: carriage bolt through the pivot holes, washer and nylon lock nut inside. Tighten until snug but still free to turn.
+5. Cut two 24 mm knobs from the dowel and screw them to the end panels from inside through the knob holes. The brackets rest on them when sitting.
+6. Screw the leg plates under the rail cleats, using the plates' straight holes (the original legs splay only about 5 degrees).
+
+Notes: the purchased legs are round 10 in tapers; the model shows the photographed square-tapered legs, about 10.4 in long, so the seat sits about 6 mm lower with the purchased legs. The hidden cleats, deck, back board and ribs are this CNC version's structure; the original probably had a sprung seat.
+
+
 

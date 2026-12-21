@@ -2,4 +2,20 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Total: |0|$0.00| |
+|#8 x 5/8 in flat-head wood screw, zinc (leg top plates, 4 per leg)|16|$1.44|https://boltdepot.com/Product-Details?product=2009|
+|#8 x 1-1/4 in flat-head wood screws, zinc, bag of 100 (frame assembly, knobs)|1|$8.65|https://boltdepot.com/Product-Details?product=2013|
+|5/16-18 nylon-insert lock nut, zinc|2|$0.20|https://boltdepot.com/Product-Details?product=2625|
+|5/16-18 x 2 in carriage bolt, zinc (back pivot)|2|$0.52|https://boltdepot.com/Product-Details?product=2773|
+|5/16 in flat washer, zinc|2|$0.12|https://boltdepot.com/Product-Details?product=2995|
+|#10 x 1-1/4 in slotted oval-head wood screw, brass (bracket to back rib)|6|$4.08|https://boltdepot.com/Product-Details?product=4229|
+|Upholstery fabric, green houndstooth, 54 in wide (Regal R-Chelsea Fern), yards|8|$220.25|https://fabricwarehouse.com/houndstooth-in-green-and-white-r-chelsea-fern-upholstery-fabric-regal-fabrics-brand-54-inch-wide-by-the-yard|
+|36 in brass upholstery zipper, YKK #4.5 closed end|3|$14.97|https://hartsfabric.com/36-brass-upholstery-zipper|
+|4 in HD36 high-density foam, seat cushion 25-1/2 x 33-1/4 in (cut 3 from one 82 x 36 x 4 in half sheet)|3|$81.00|https://www.foambymail.com/product/hd36-high-quality-foam.html|
+|2 in HD36 high-density foam half sheet 82 x 36 in (cut two 78 x 17 in back layers)|1|$40.99|https://www.foambymail.com/product/hd36-high-quality-foam.html|
+|Polyester fiberfill (Dacron wrap), 1 in thick, 60 in wide, feet|18|$34.92|https://www.foambymail.com/product/polyester-fiberfill.html|
+|10 in mid-century tapered hardwood leg, unfinished (American Pro Decor 5APD11612, sold as a 4-pack)|4|$61.72|https://www.homedepot.com/p/American-Pro-Decor-10-in-x-2-1-8-in-Mid-Century-Unfinished-Hardwood-Round-Taper-Leg-4-Pack-5APD11612/320191001|
+|Arrow T50 3/8 in heavy-duty staples, 1,250-pack (fabric onto back board)|1|$4.97|https://www.homedepot.com/p/Arrow-T50-3-8-in-Leg-x-3-8-in-506-Galvanized-Medium-Crown-Divergent-Point-20-Gauge-Heavy-Duty-Steel-Staples-1-250-pack-506/100055916|
+|Titebond II wood glue, 16 oz|1|$8.98|https://www.homedepot.com/p/Titebond-II-16-oz-Premium-Wood-Glue-5004/100144210|
+|Leg top plate, straight + 78 deg flare, 5/16-18 (Waddell 2750)|4|$12.12|https://www.homedepot.com/p/Waddell-Dual-Top-Plate-with-78-Flare-3-6875-in-x-2-375-in-Steel-Mounting-Hardware-Furniture-Leg-Easy-Installation-2750/100547223|
+|1-1/4 in round oak dowel, 36 in (cut two 1 in stop knobs, stain walnut)|1|$11.28|https://www.lowes.com/pd/Madison-Mill-Round-Oak-Dowel-Actual-36-in-L-x-1-25-in-dia/3040786|
+|Total: |73|$506.21| |
