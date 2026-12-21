@@ -36,7 +36,8 @@
           "type": "PNG",
           "repoOwner": "BarbourSmith",
           "repoName": "Folding_Couch",
-          "SVGwidth": 10
+          "SVGwidth": 10,
+          "referenceWidth": 1179
         },
         {
           "atomType": "Import",
