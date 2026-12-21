@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "Back_Angle",
-      "ioValue": 113.9
+      "ioValue": 0
     }
   ],
   "topLevel": true,
@@ -3983,7 +3983,7 @@
         },
         {
           "name": "x-axis degrees",
-          "ioValue": 113.9,
+          "ioValue": 0,
           "currentEquation": "Back_Angle"
         },
         {
@@ -4686,7 +4686,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# Folding Couch: 1970s Czechoslovak convertible sofa bed\n\nA CNC-cut reproduction of the convertible sofa bed by Opp Drevovyroba (Czechoslovakia, 1970s) shown in this project's reference photos. The back folds forward on two pivot bolts. Sitting, each arm bracket rests on a wooden stop knob. Folded flat, the back cushion extends the seat into a 1944 x 1302 mm bed, and each armrest becomes a leg standing on the floor.\n\n## Back_Angle slider\n- **0** = sitting, as photographed. **113.9** = bed.\n- At 113.9 the back cushion's top lies exactly level at 401 mm, the same height as the seat cushions, its end meets the front of the seat cushions with no gap, and the armrest feet just touch the floor.\n- The back, both side brackets, the armrests and the back cushion turn together about the pivot bolts, 299 mm behind the front of the frame and 188 mm above the floor.\n\n## Main dimensions (mm)\n| | |\n|---|---|\n| Length between end panels | 1980 (2028 over the arm hardware) |\n| Frame depth | 840 (865 to the back of the seat cushions) |\n| Height to top of back | about 815 |\n| Seat height, top of cushion | 401 |\n| Bed, unfolded | 1944 x 1302, top level at 401 |\n\n## How it was measured\nThe photos were solved together as a photogrammetry problem: 47 matched points (end panel corners, feet, pivot bolts, stop knob, bracket screws) gave the three camera positions and the frame's proportions to 0.9 px RMS. The scale comes from dealer listings for this model (204 cm wide over the arms, 84 cm deep, 195 x 128 cm bed), which the solved proportions match within about 1%. The seller's video (justchairs.eu) confirmed the fold. The bracket outline was traced from the side photo, corrected for perspective, and rebuilt from straight edges, round ends and 80 mm arcs. Projected back through the solved side camera, the finished model lands within 1.4 px of the photo.\n\n## CNC-cut parts: 18 mm (3/4 in) Baltic birch plywood, 2 sheets of 4 x 8 ft\n| Part | Qty | Size (mm) |\n|---|---|---|\n| End Panel (V-bottom side) | 2 | 840 x 204 |\n| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 |\n| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 |\n| Seat Rail (front and back) | 2 | 1944 x 43 |\n| Rail Cleat | 2 | 1944 x 80 |\n| End Cleat | 2 | 644 x 43 |\n| Seat Deck | 1 | 1944 x 804 |\n| Back Board | 1 | 1944 x 405 |\n| Back Rib | 2 | 405 x 77 |\n\nCut files: the Gcode atom writes Maslow G-code for each sheet (1/4 in bit, 3 passes). The Export atom writes the nested layout as SVG (96 dpi) for other CAM software. Plywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.\n\n## Purchased parts\nThe bill of materials lists every purchased part with a source and price (checked December 2026, about $506 before plywood, shipping and tax): four 10 in tapered legs with top plates, two pivot sets (5/16-18 x 2 in carriage bolt, washer, nylon lock nut), a 1-1/4 in oak dowel for the two stop knobs, brass #10 oval-head screws for the brackets, #8 wood screws, wood glue, HD36 foam (a 4 in half sheet makes the three 25-1/2 x 34 in seat cushions, a 2 in half sheet the back), Dacron wrap, 8 yards of 54 in upholstery fabric, three zippers and staples.\n\n## Assembly\n1. Glue and screw the rail cleats inside the front and back rails and the end cleats inside the end panels. Screw the rails between the end panels, then glue and screw the deck onto the cleats.\n2. Laminate each armrest from two layers, round the edges, and glue and screw it onto its bracket's arm. Stain the brackets, armrests and knobs walnut. Finish everything with clear lacquer.\n3. Screw each back rib to the inside of its bracket with three brass oval-head screws through the bracket's holes, then screw the back board between the ribs. Wrap the board in foam and Dacron and staple the fabric to it.\n4. Bolt each bracket to the outside of its end panel: carriage bolt through the pivot holes, washer and nylon lock nut inside. Tighten until snug but still free to turn.\n5. Cut two 24 mm knobs from the dowel and screw them to the end panels from inside through the knob holes. The brackets rest on them when sitting.\n6. Screw the leg plates under the rail cleats, using the plates' straight holes (the original legs splay only about 5 degrees).\n\nNotes: the purchased legs are round 10 in tapers; the model shows the photographed square-tapered legs, about 10.4 in long, so the seat sits about 6 mm lower with the purchased legs (lower the bed stop accordingly). When sitting, the back cushion rests about 18 mm into the seat cushion, as the foam compresses. The cushion edges are rounded 20 mm, so the bed has shallow creases where the cushions meet. The hidden cleats, deck, back board and ribs are this CNC version's structure; the original probably had a sprung seat.",
+      "readMeText": "# Folding Couch: 1970s Czechoslovak convertible sofa bed\n\nA CNC-cut reproduction of the convertible sofa bed by Opp Drevovyroba (Czechoslovakia, 1970s) shown in this project's reference photos. The back folds forward on two pivot bolts. Sitting, each arm bracket rests on a wooden stop knob. Folded flat, the back cushion extends the seat into a 1944 x 1302 mm bed, and each armrest becomes a leg standing on the floor.\n\n## Back_Angle slider\n- **0** = sitting, as photographed. **113.9** = bed.\n- At 113.9 the back cushion's top lies exactly level at 401 mm, the same height as the seat cushions, its end meets the front of the seat cushions with no gap, and the armrest feet just touch the floor.\n- The back, both side brackets, the armrests and the back cushion turn together about the pivot bolts, 299 mm behind the front of the frame and 188 mm above the floor.\n\n## Main dimensions (mm)\n| | |\n|---|---|\n| Length between end panels | 1980 (2028 over the arm hardware) |\n| Frame depth | 840 (865 to the back of the seat cushions) |\n| Height to top of back | about 815 |\n| Seat height, top of cushion | 401 |\n| Bed, unfolded | 1944 x 1302, top level at 401 |\n\n## How it was measured\nThe photos were solved together as a photogrammetry problem: 47 matched points (end panel corners, feet, pivot bolts, stop knob, bracket screws) gave the three camera positions and the frame's proportions to 0.9 px RMS. The scale comes from dealer listings for this model (204 cm wide over the arms, 84 cm deep, 195 x 128 cm bed), which the solved proportions match within about 1%. The seller's video (justchairs.eu) confirmed the fold. The bracket outline was traced from the side photo, corrected for perspective, and rebuilt from straight edges, round ends and 80 mm arcs. Projected back through the solved side camera, the finished model lands within 1.4 px of the photo.\n\n## Cutting: panel saw at the store, then CNC\nTwo 4 x 8 ft sheets of 18 mm (3/4 in) Baltic birch. The four parts that share the 1944 mm length are cut on the store's panel saw (see the Panel Saw Plan molecule; its Export atom writes the plan as SVG). Kerf assumed 3.2 mm (1/8 in): measure each cut from the last cut edge.\n\n- **Sheet 1:** 1) crosscut at 1944 mm (76-17/32 in). 2) Rip the Seat Deck at 804 mm (31-21/32 in). 3) Rip the Back Board at 405 mm (15-15/16 in). Leaves a 491 x 1219 mm offcut.\n- **Sheet 2:** 1) crosscut at 1944 mm. 2-3) Rip two Rail Cleats at 80 mm (3-5/32 in). 4-5) Rip two Seat Rails at 43 mm (1-11/16 in). Leaves a 1944 x 960 mm remnant for the CNC, and a 491 x 1219 mm offcut.\n\nThe other 12 parts nest on the 1944 x 960 remnant (Cut Layout set to 1940 x 955). The Gcode atom makes one Maslow file (1/4 in bit, 3 passes) with X/Y 0,0 at the centre of the remnant; the parts use its left 1150 mm, leaving about 790 x 955 mm spare. The second Export atom writes the CNC layout as SVG (96 dpi).\n\n| Part | Qty | Size (mm) | Cut on |\n|---|---|---|---|\n| Seat Deck | 1 | 1944 x 804 | panel saw |\n| Back Board | 1 | 1944 x 405 | panel saw |\n| Rail Cleat | 2 | 1944 x 80 | panel saw |\n| Seat Rail (front and back) | 2 | 1944 x 43 | panel saw |\n| End Panel (V-bottom side) | 2 | 840 x 204 | CNC |\n| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 | CNC |\n| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 | CNC |\n| End Cleat | 2 | 644 x 43 | CNC |\n| Back Rib | 2 | 405 x 77 | CNC |\n\nPlywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.\n\n## Purchased parts\nThe bill of materials lists every purchased part with a source and price (checked December 2026, about $506 before plywood, shipping and tax): four 10 in tapered legs with top plates, two pivot sets (5/16-18 x 2 in carriage bolt, washer, nylon lock nut), a 1-1/4 in oak dowel for the two stop knobs, brass #10 oval-head screws for the brackets, #8 wood screws, wood glue, HD36 foam (a 4 in half sheet makes the three 25-1/2 x 34 in seat cushions, a 2 in half sheet the back), Dacron wrap, 8 yards of 54 in upholstery fabric, three zippers and staples.\n\n## Assembly\n1. Glue and screw the rail cleats inside the front and back rails and the end cleats inside the end panels. Screw the rails between the end panels, then glue and screw the deck onto the cleats.\n2. Laminate each armrest from two layers, round the edges, and glue and screw it onto its bracket's arm. Stain the brackets, armrests and knobs walnut. Finish everything with clear lacquer.\n3. Screw each back rib to the inside of its bracket with three brass oval-head screws through the bracket's holes, then screw the back board between the ribs. Wrap the board in foam and Dacron and staple the fabric to it.\n4. Bolt each bracket to the outside of its end panel: carriage bolt through the pivot holes, washer and nylon lock nut inside. Tighten until snug but still free to turn.\n5. Cut two 24 mm knobs from the dowel and screw them to the end panels from inside through the knob holes. The brackets rest on them when sitting.\n6. Screw the leg plates under the rail cleats, using the plates' straight holes (the original legs splay only about 5 degrees).\n\nNotes: the purchased legs are round 10 in tapers; the model shows the photographed square-tapered legs, about 10.4 in long, so the seat sits about 6 mm lower with the purchased legs (lower the bed stop accordingly). When sitting, the back cushion rests about 18 mm into the seat cushion, as the foam compresses. The cushion edges are rounded 20 mm, so the bed has shallow creases where the cushions meet. The hidden cleats, deck, back board and ribs are this CNC version's structure; the original probably had a sprung seat.",
       "global": true
     },
     {
@@ -4820,6 +4820,22 @@
                 }
               ],
               "selectedColor": "Grey"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.45,
+              "y": 0.7,
+              "uniqueID": "id-2951",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -4836,7 +4852,7 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2496",
-              "ap2ID": "id-2500"
+              "ap2ID": "id-2951"
             },
             {
               "ap2Name": "geometry",
@@ -4847,6 +4863,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-2506",
               "ap2ID": "id-2486"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2951",
+              "ap2ID": "id-2500"
             }
           ],
           "fileTypeVersion": 1
@@ -5016,13 +5037,93 @@
               ],
               "selectedColor": "Custom",
               "customColor": "#e3c08f"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.6,
+              "y": 0.7,
+              "uniqueID": "id-2955",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.1,
+              "y": 0.4,
+              "uniqueID": "id-3007",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 1938
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 798
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.2,
+              "y": 0.35,
+              "uniqueID": "id-3011",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.1,
+              "y": 0.75,
+              "uniqueID": "id-3015",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 1938
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 399
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.2,
+              "y": 0.65,
+              "uniqueID": "id-3019",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "geometry",
+              "ap2Name": "retain",
               "ap1ID": "id-2519",
-              "ap2ID": "id-2523"
+              "ap2ID": "id-3011"
             },
             {
               "ap2Name": "Shape 1",
@@ -5030,9 +5131,9 @@
               "ap2ID": "id-2539"
             },
             {
-              "ap2Name": "geometry",
+              "ap2Name": "retain",
               "ap1ID": "id-2529",
-              "ap2ID": "id-2533"
+              "ap2ID": "id-3019"
             },
             {
               "ap2Name": "Shape2",
@@ -5042,12 +5143,37 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2539",
-              "ap2ID": "id-2545"
+              "ap2ID": "id-2955"
             },
             {
               "ap2Name": "number or geometry",
               "ap1ID": "id-2545",
               "ap2ID": "id-2517"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2955",
+              "ap2ID": "id-2545"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-3007",
+              "ap2ID": "id-3011"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3011",
+              "ap2ID": "id-2523"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-3015",
+              "ap2ID": "id-3019"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3019",
+              "ap2ID": "id-2533"
             }
           ],
           "fileTypeVersion": 1
@@ -5249,18 +5375,93 @@
               ],
               "selectedColor": "Custom",
               "customColor": "#e3c08f"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.6,
+              "y": 0.7,
+              "uniqueID": "id-2959",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.05,
+              "y": 0.35,
+              "uniqueID": "id-3023",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 1938
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 74
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.2,
+              "y": 0.25,
+              "uniqueID": "id-3027",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.05,
+              "y": 0.75,
+              "uniqueID": "id-3031",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 1938
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 37
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.2,
+              "y": 0.65,
+              "uniqueID": "id-3035",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "geometry",
+              "ap2Name": "retain",
               "ap1ID": "id-2552",
-              "ap2ID": "id-2556"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-2552",
-              "ap2ID": "id-2562"
+              "ap2ID": "id-3027"
             },
             {
               "ap2Name": "Shape 1",
@@ -5273,14 +5474,9 @@
               "ap2ID": "id-2584"
             },
             {
-              "ap2Name": "geometry",
+              "ap2Name": "retain",
               "ap1ID": "id-2568",
-              "ap2ID": "id-2572"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-2568",
-              "ap2ID": "id-2578"
+              "ap2ID": "id-3035"
             },
             {
               "ap2Name": "Shape3",
@@ -5295,12 +5491,47 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2584",
-              "ap2ID": "id-2592"
+              "ap2ID": "id-2959"
             },
             {
               "ap2Name": "number or geometry",
               "ap1ID": "id-2592",
               "ap2ID": "id-2550"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2959",
+              "ap2ID": "id-2592"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-3023",
+              "ap2ID": "id-3027"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3027",
+              "ap2ID": "id-2556"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3027",
+              "ap2ID": "id-2562"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-3031",
+              "ap2ID": "id-3035"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3035",
+              "ap2ID": "id-2572"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3035",
+              "ap2ID": "id-2578"
             }
           ],
           "fileTypeVersion": 1
@@ -5461,6 +5692,22 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.4,
+              "y": 0.85,
+              "uniqueID": "id-2963",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -5487,7 +5734,7 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2616",
-              "ap2ID": "id-2620"
+              "ap2ID": "id-2963"
             },
             {
               "ap2Name": "Shape 1",
@@ -5498,6 +5745,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-2626",
               "ap2ID": "id-2597"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2963",
+              "ap2ID": "id-2620"
             }
           ],
           "fileTypeVersion": 1
@@ -5769,6 +6021,48 @@
                 }
               ],
               "selectedColor": "Black"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.65,
+              "y": 0.7,
+              "uniqueID": "id-2967",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.75,
+              "y": 0.7,
+              "uniqueID": "id-2971",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 1
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -5815,12 +6109,22 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2683",
-              "ap2ID": "id-2691"
+              "ap2ID": "id-2967"
             },
             {
               "ap2Name": "number or geometry",
               "ap1ID": "id-2691",
               "ap2ID": "id-2637"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2967",
+              "ap2ID": "id-2971"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2971",
+              "ap2ID": "id-2691"
             }
           ],
           "fileTypeVersion": 1
@@ -6029,6 +6333,48 @@
                 }
               ],
               "selectedColor": "Grey"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.65,
+              "y": 0.7,
+              "uniqueID": "id-2977",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.75,
+              "y": 0.7,
+              "uniqueID": "id-2981",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 1
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -6065,12 +6411,22 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2731",
-              "ap2ID": "id-2738"
+              "ap2ID": "id-2977"
             },
             {
               "ap2Name": "number or geometry",
               "ap1ID": "id-2738",
               "ap2ID": "id-2696"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2977",
+              "ap2ID": "id-2981"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2981",
+              "ap2ID": "id-2738"
             }
           ],
           "fileTypeVersion": 1
@@ -6359,6 +6715,48 @@
                 }
               ],
               "selectedColor": "Black"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.65,
+              "y": 0.7,
+              "uniqueID": "id-2987",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.75,
+              "y": 0.7,
+              "uniqueID": "id-2991",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 1
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -6405,12 +6803,22 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2795",
-              "ap2ID": "id-2803"
+              "ap2ID": "id-2987"
             },
             {
               "ap2Name": "number or geometry",
               "ap1ID": "id-2803",
               "ap2ID": "id-2749"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2987",
+              "ap2ID": "id-2991"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2991",
+              "ap2ID": "id-2803"
             }
           ],
           "fileTypeVersion": 1
@@ -6623,6 +7031,48 @@
                 }
               ],
               "selectedColor": "Black"
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.65,
+              "y": 0.7,
+              "uniqueID": "id-2997",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.75,
+              "y": 0.7,
+              "uniqueID": "id-3001",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 1
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -6669,12 +7119,22 @@
             {
               "ap2Name": "geometry",
               "ap1ID": "id-2844",
-              "ap2ID": "id-2852"
+              "ap2ID": "id-2997"
             },
             {
               "ap2Name": "number or geometry",
               "ap1ID": "id-2852",
               "ap2ID": "id-2808"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2997",
+              "ap2ID": "id-3001"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-3001",
+              "ap2ID": "id-2852"
             }
           ],
           "fileTypeVersion": 1

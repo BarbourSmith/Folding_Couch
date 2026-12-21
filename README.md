@@ -32,20 +32,27 @@ A CNC-cut reproduction of the convertible sofa bed by Opp Drevovyroba (Czechoslo
 ## How it was measured
 The photos were solved together as a photogrammetry problem: 47 matched points (end panel corners, feet, pivot bolts, stop knob, bracket screws) gave the three camera positions and the frame's proportions to 0.9 px RMS. The scale comes from dealer listings for this model (204 cm wide over the arms, 84 cm deep, 195 x 128 cm bed), which the solved proportions match within about 1%. The seller's video (justchairs.eu) confirmed the fold. The bracket outline was traced from the side photo, corrected for perspective, and rebuilt from straight edges, round ends and 80 mm arcs. Projected back through the solved side camera, the finished model lands within 1.4 px of the photo.
 
-## CNC-cut parts: 18 mm (3/4 in) Baltic birch plywood, 2 sheets of 4 x 8 ft
-| Part | Qty | Size (mm) |
-|---|---|---|
-| End Panel (V-bottom side) | 2 | 840 x 204 |
-| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 |
-| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 |
-| Seat Rail (front and back) | 2 | 1944 x 43 |
-| Rail Cleat | 2 | 1944 x 80 |
-| End Cleat | 2 | 644 x 43 |
-| Seat Deck | 1 | 1944 x 804 |
-| Back Board | 1 | 1944 x 405 |
-| Back Rib | 2 | 405 x 77 |
+## Cutting: panel saw at the store, then CNC
+Two 4 x 8 ft sheets of 18 mm (3/4 in) Baltic birch. The four parts that share the 1944 mm length are cut on the store's panel saw (see the Panel Saw Plan molecule; its Export atom writes the plan as SVG). Kerf assumed 3.2 mm (1/8 in): measure each cut from the last cut edge.
 
-Cut files: the Gcode atom writes Maslow G-code for each sheet (1/4 in bit, 3 passes). The Export atom writes the nested layout as SVG (96 dpi) for other CAM software. Plywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.
+- **Sheet 1:** 1) crosscut at 1944 mm (76-17/32 in). 2) Rip the Seat Deck at 804 mm (31-21/32 in). 3) Rip the Back Board at 405 mm (15-15/16 in). Leaves a 491 x 1219 mm offcut.
+- **Sheet 2:** 1) crosscut at 1944 mm. 2-3) Rip two Rail Cleats at 80 mm (3-5/32 in). 4-5) Rip two Seat Rails at 43 mm (1-11/16 in). Leaves a 1944 x 960 mm remnant for the CNC, and a 491 x 1219 mm offcut.
+
+The other 12 parts nest on the 1944 x 960 remnant (Cut Layout set to 1940 x 955). The Gcode atom makes one Maslow file (1/4 in bit, 3 passes) with X/Y 0,0 at the centre of the remnant; the parts use its left 1150 mm, leaving about 790 x 955 mm spare. The second Export atom writes the CNC layout as SVG (96 dpi).
+
+| Part | Qty | Size (mm) | Cut on |
+|---|---|---|---|
+| Seat Deck | 1 | 1944 x 804 | panel saw |
+| Back Board | 1 | 1944 x 405 | panel saw |
+| Rail Cleat | 2 | 1944 x 80 | panel saw |
+| Seat Rail (front and back) | 2 | 1944 x 43 | panel saw |
+| End Panel (V-bottom side) | 2 | 840 x 204 | CNC |
+| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 | CNC |
+| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 | CNC |
+| End Cleat | 2 | 644 x 43 | CNC |
+| Back Rib | 2 | 405 x 77 | CNC |
+
+Plywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.
 
 ## Purchased parts
 The bill of materials lists every purchased part with a source and price (checked December 2026, about $506 before plywood, shipping and tax): four 10 in tapered legs with top plates, two pivot sets (5/16-18 x 2 in carriage bolt, washer, nylon lock nut), a 1-1/4 in oak dowel for the two stop knobs, brass #10 oval-head screws for the brackets, #8 wood screws, wood glue, HD36 foam (a 4 in half sheet makes the three 25-1/2 x 34 in seat cushions, a 2 in half sheet the back), Dacron wrap, 8 yards of 54 in upholstery fabric, three zippers and staples.
