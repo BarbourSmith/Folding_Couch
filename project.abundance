@@ -87,7 +87,13 @@
           "SVGwidth": 10
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-14",
+          "ap2ID": "id-6"
+        }
+      ],
       "fileTypeVersion": 1
     }
   ],
