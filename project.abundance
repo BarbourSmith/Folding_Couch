@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "Back_Angle",
-      "ioValue": 0
+      "ioValue": 113.9
     }
   ],
   "topLevel": true,
@@ -21,7 +21,7 @@
       "type": "range",
       "options": [],
       "min": 0,
-      "max": 113.3
+      "max": 113.9
     },
     {
       "atomType": "Molecule",
@@ -1477,7 +1477,7 @@
                 },
                 {
                   "name": "Y_Length",
-                  "ioValue": 847
+                  "ioValue": 865
                 },
                 {
                   "name": "Radius",
@@ -1534,7 +1534,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 847
+                      "ioValue": 865
                     },
                     {
                       "name": "cornerRadius",
@@ -1745,7 +1745,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 441.5
+                  "ioValue": 432.5
                 },
                 {
                   "name": "zDist",
@@ -1780,8 +1780,8 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "4 in HD36 high-density foam, seat cushion 25-1/2 x 33-1/4 in (cut 3 from one 82 x 36 x 4 in half sheet)",
-                  "currentEquation": "4 in HD36 high-density foam, seat cushion 25-1/2 x 33-1/4 in (cut 3 from one 82 x 36 x 4 in half sheet)"
+                  "ioValue": "4 in HD36 high-density foam, seat cushion 25-1/2 x 34 in (cut 3 from one 82 x 36 x 4 in half sheet)",
+                  "currentEquation": "4 in HD36 high-density foam, seat cushion 25-1/2 x 34 in (cut 3 from one 82 x 36 x 4 in half sheet)"
                 },
                 {
                   "name": "Number Needed",
@@ -1798,7 +1798,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "4 in HD36 high-density foam, seat cushion 25-1/2 x 33-1/4 in (cut 3 from one 82 x 36 x 4 in half sheet)",
+                "BOMitemName": "4 in HD36 high-density foam, seat cushion 25-1/2 x 34 in (cut 3 from one 82 x 36 x 4 in half sheet)",
                 "numberNeeded": 1,
                 "costUSD": 27,
                 "source": "https://www.foambymail.com/product/hd36-high-quality-foam.html"
@@ -3983,7 +3983,7 @@
         },
         {
           "name": "x-axis degrees",
-          "ioValue": 0,
+          "ioValue": 113.9,
           "currentEquation": "Back_Angle"
         },
         {
@@ -4176,81 +4176,81 @@
           "downwardFaceIndex": 0,
           "faceCount": 6,
           "faceNormal": [
-            -8.96050558979211e-17,
-            0.9149596678498253,
-            -0.40354529635239006
+            5.546678239835239e-32,
+            3.330669073875469e-16,
+            0.9999999999999997
           ]
         },
         {
           "downwardFaceIndex": 8,
           "faceCount": 10,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 8,
           "faceCount": 10,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 28,
           "faceCount": 30,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 28,
           "faceCount": 30,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 8,
           "faceCount": 10,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 8,
           "faceCount": 10,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 8,
           "faceCount": 10,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         },
         {
           "downwardFaceIndex": 8,
           "faceCount": 10,
           "faceNormal": [
-            -1.0000000000000004,
-            -2.2204460492503136e-16,
-            -4.930380657631324e-32
+            -0.9999999999999998,
+            1.5225386871835453e-16,
+            6.746962768142611e-17
           ]
         }
       ],
@@ -4291,149 +4291,149 @@
       "placements": [
         [
           {
+            "id": 9,
+            "rotate": 90,
+            "translate": {
+              "x": 978.4999389648438,
+              "y": 209
+            }
+          },
+          {
             "id": 7,
+            "rotate": 90,
+            "translate": {
+              "x": 978.4999389648438,
+              "y": 464.5
+            }
+          },
+          {
+            "id": 6,
             "rotate": 270,
             "translate": {
               "x": 978.5,
-              "y": 46.5
-            }
-          },
-          {
-            "id": 4,
-            "rotate": 90,
-            "translate": {
-              "x": 978.4999389648438,
-              "y": 121
-            }
-          },
-          {
-            "id": 8,
-            "rotate": 90,
-            "translate": {
-              "x": 978.4999389648438,
               "y": 557.5
             }
           },
           {
-            "id": 10,
-            "rotate": 180,
+            "id": 12,
+            "rotate": 270,
             "translate": {
-              "x": 2001.97998046875,
-              "y": 284.3699951171875
+              "x": 411.04998779296875,
+              "y": 780.8599853515625
+            }
+          },
+          {
+            "id": 5,
+            "rotate": 90,
+            "translate": {
+              "x": 978.4999389648438,
+              "y": 985.6400146484375
+            }
+          },
+          {
+            "id": 1,
+            "rotate": 90,
+            "translate": {
+              "x": 985.2699584960938,
+              "y": 712.5
             }
           },
           {
             "id": 0,
-            "rotate": 90,
+            "rotate": 270,
             "translate": {
-              "x": 426.5,
-              "y": 1074.5
+              "x": 1422.679931640625,
+              "y": 849.1400146484375
             }
           },
           {
             "id": 11,
-            "rotate": 180,
-            "translate": {
-              "x": 2001.97998046875,
-              "y": 702.3699951171875
-            }
-          },
-          {
-            "id": 17,
             "rotate": 90,
             "translate": {
-              "x": 113.0999984741211,
-              "y": 1125.320068359375
-            }
-          },
-          {
-            "id": 3,
-            "rotate": 270,
-            "translate": {
-              "x": 1175.5,
-              "y": 1085.25
-            }
-          },
-          {
-            "id": 16,
-            "rotate": 270,
-            "translate": {
-              "x": 113.0999984741211,
-              "y": 1162.6099853515625
-            }
-          },
-          {
-            "id": 14,
-            "rotate": 180,
-            "translate": {
-              "x": 1974.7999267578125,
-              "y": 1067.6199951171875
-            }
-          },
-          {
-            "id": 15,
-            "rotate": 90,
-            "translate": {
-              "x": 819.7099609375,
-              "y": 1131.8900146484375
+              "x": 1620.6400146484375,
+              "y": 723.739990234375
             }
           },
           {
             "id": 2,
             "rotate": 270,
             "translate": {
-              "x": 1181.5,
-              "y": 1029.25
+              "x": 328.5,
+              "y": 1041.6400146484375
+            }
+          },
+          {
+            "id": 14,
+            "rotate": 270,
+            "translate": {
+              "x": 113.0999984741211,
+              "y": 939
+            }
+          },
+          {
+            "id": 17,
+            "rotate": 270,
+            "translate": {
+              "x": 113.0999984741211,
+              "y": 652.4900512695312
+            }
+          },
+          {
+            "id": 10,
+            "rotate": 270,
+            "translate": {
+              "x": 866,
+              "y": 1058.6400146484375
+            }
+          },
+          {
+            "id": 3,
+            "rotate": 270,
+            "translate": {
+              "x": 1403.5,
+              "y": 1041.6400146484375
+            }
+          },
+          {
+            "id": 16,
+            "rotate": 180,
+            "translate": {
+              "x": 1848.2899169921875,
+              "y": 751.469970703125
+            }
+          },
+          {
+            "id": 4,
+            "rotate": 270,
+            "translate": {
+              "x": 978.5,
+              "y": 1131.6400146484375
+            }
+          },
+          {
+            "id": 15,
+            "rotate": 0,
+            "translate": {
+              "x": 1885.56005859375,
+              "y": 844.5400390625
             }
           }
         ],
         [
           {
-            "id": 6,
+            "id": 8,
             "rotate": 90,
             "translate": {
               "x": 978.4999389648438,
-              "y": 46.5
-            }
-          },
-          {
-            "id": 5,
-            "rotate": 270,
-            "translate": {
-              "x": 978.5,
-              "y": 121
-            }
-          },
-          {
-            "id": 9,
-            "rotate": 270,
-            "translate": {
-              "x": 978.5,
-              "y": 358
-            }
-          },
-          {
-            "id": 12,
-            "rotate": 90,
-            "translate": {
-              "x": 411.1199951171875,
-              "y": 743.780029296875
-            }
-          },
-          {
-            "id": 1,
-            "rotate": 60,
-            "translate": {
-              "x": 876.791748046875,
-              "y": 872.303955078125
+              "y": 408.5
             }
           },
           {
             "id": 13,
-            "rotate": 270,
+            "rotate": 90,
             "translate": {
-              "x": 1419.929931640625,
-              "y": 954.4599609375
+              "x": 411.1199951171875,
+              "y": 993.780029296875
             }
           }
         ]
@@ -4790,7 +4790,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# Folding Couch: 1970s Czechoslovak convertible sofa bed\n\nA CNC-cut reproduction of the convertible sofa bed by Opp Drevovyroba (Czechoslovakia, 1970s) shown in this project's reference photos. The back folds forward on two pivot bolts. Sitting, each arm bracket rests on a wooden stop knob. Folded flat, the back cushion extends the seat into a 1944 x 1309 mm bed, and each armrest becomes a leg standing on the floor.\n\n## Back_Angle slider\n- **0** = sitting, as photographed. **113.3** = bed: the back lies flat at seat height and the armrest feet touch the floor.\n- The back, both side brackets, the armrests and the back cushion turn together about the pivot bolts, 299 mm behind the front of the frame and 188 mm above the floor.\n\n## Main dimensions (mm)\n| | |\n|---|---|\n| Length between end panels | 1980 (2028 over the arm hardware) |\n| Frame depth | 840 (865 to the back of the seat cushions) |\n| Height to top of back | about 815 |\n| Seat height, top of cushion | 401 |\n| Bed, unfolded | 1944 x 1309, surface about 405 high |\n\n## How it was measured\nThe photos were solved together as a photogrammetry problem: 47 matched points (end panel corners, feet, pivot bolts, stop knob, bracket screws) gave the three camera positions and the frame's proportions to 0.9 px RMS. The scale comes from dealer listings for this model (204 cm wide over the arms, 84 cm deep, 195 x 128 cm bed), which the solved proportions match within about 1%. The seller's video (justchairs.eu) confirmed the fold. The bracket outline was traced from the side photo, corrected for perspective, and rebuilt from straight edges, round ends and 80 mm arcs. Projected back through the solved side camera, the finished model lands within 1.4 px of the photo.\n\n## CNC-cut parts: 18 mm (3/4 in) Baltic birch plywood, 2 sheets of 4 x 8 ft\n| Part | Qty | Size (mm) |\n|---|---|---|\n| End Panel (V-bottom side) | 2 | 840 x 204 |\n| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 |\n| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 |\n| Seat Rail (front and back) | 2 | 1944 x 43 |\n| Rail Cleat | 2 | 1944 x 80 |\n| End Cleat | 2 | 644 x 43 |\n| Seat Deck | 1 | 1944 x 804 |\n| Back Board | 1 | 1944 x 405 |\n| Back Rib | 2 | 405 x 77 |\n\nCut files: the Gcode atom writes Maslow G-code for each sheet (1/4 in bit, 3 passes). The Export atom writes the nested layout as SVG (96 dpi) for other CAM software. Plywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.\n\n## Purchased parts\nThe bill of materials lists every purchased part with a source and price (checked December 2026, about $506 before plywood, shipping and tax): four 10 in tapered legs with top plates, two pivot sets (5/16-18 x 2 in carriage bolt, washer, nylon lock nut), a 1-1/4 in oak dowel for the two stop knobs, brass #10 oval-head screws for the brackets, #8 wood screws, wood glue, HD36 foam (a 4 in half sheet makes the three seat cushions, a 2 in half sheet the back), Dacron wrap, 8 yards of 54 in upholstery fabric, three zippers and staples.\n\n## Assembly\n1. Glue and screw the rail cleats inside the front and back rails and the end cleats inside the end panels. Screw the rails between the end panels, then glue and screw the deck onto the cleats.\n2. Laminate each armrest from two layers, round the edges, and glue and screw it onto its bracket's arm. Stain the brackets, armrests and knobs walnut. Finish everything with clear lacquer.\n3. Screw each back rib to the inside of its bracket with three brass oval-head screws through the bracket's holes, then screw the back board between the ribs. Wrap the board in foam and Dacron and staple the fabric to it.\n4. Bolt each bracket to the outside of its end panel: carriage bolt through the pivot holes, washer and nylon lock nut inside. Tighten until snug but still free to turn.\n5. Cut two 24 mm knobs from the dowel and screw them to the end panels from inside through the knob holes. The brackets rest on them when sitting.\n6. Screw the leg plates under the rail cleats, using the plates' straight holes (the original legs splay only about 5 degrees).\n\nNotes: the purchased legs are round 10 in tapers; the model shows the photographed square-tapered legs, about 10.4 in long, so the seat sits about 6 mm lower with the purchased legs. The hidden cleats, deck, back board and ribs are this CNC version's structure; the original probably had a sprung seat.",
+      "readMeText": "# Folding Couch: 1970s Czechoslovak convertible sofa bed\n\nA CNC-cut reproduction of the convertible sofa bed by Opp Drevovyroba (Czechoslovakia, 1970s) shown in this project's reference photos. The back folds forward on two pivot bolts. Sitting, each arm bracket rests on a wooden stop knob. Folded flat, the back cushion extends the seat into a 1944 x 1302 mm bed, and each armrest becomes a leg standing on the floor.\n\n## Back_Angle slider\n- **0** = sitting, as photographed. **113.9** = bed.\n- At 113.9 the back cushion's top lies exactly level at 401 mm, the same height as the seat cushions, its end meets the front of the seat cushions with no gap, and the armrest feet just touch the floor.\n- The back, both side brackets, the armrests and the back cushion turn together about the pivot bolts, 299 mm behind the front of the frame and 188 mm above the floor.\n\n## Main dimensions (mm)\n| | |\n|---|---|\n| Length between end panels | 1980 (2028 over the arm hardware) |\n| Frame depth | 840 (865 to the back of the seat cushions) |\n| Height to top of back | about 815 |\n| Seat height, top of cushion | 401 |\n| Bed, unfolded | 1944 x 1302, top level at 401 |\n\n## How it was measured\nThe photos were solved together as a photogrammetry problem: 47 matched points (end panel corners, feet, pivot bolts, stop knob, bracket screws) gave the three camera positions and the frame's proportions to 0.9 px RMS. The scale comes from dealer listings for this model (204 cm wide over the arms, 84 cm deep, 195 x 128 cm bed), which the solved proportions match within about 1%. The seller's video (justchairs.eu) confirmed the fold. The bracket outline was traced from the side photo, corrected for perspective, and rebuilt from straight edges, round ends and 80 mm arcs. Projected back through the solved side camera, the finished model lands within 1.4 px of the photo.\n\n## CNC-cut parts: 18 mm (3/4 in) Baltic birch plywood, 2 sheets of 4 x 8 ft\n| Part | Qty | Size (mm) |\n|---|---|---|\n| End Panel (V-bottom side) | 2 | 840 x 204 |\n| Side Bracket (back support, arm, pivot leg) | 2 | 528 x 673 |\n| Armrest Layer (glue 2 per arm) | 4 | 213 x 24 |\n| Seat Rail (front and back) | 2 | 1944 x 43 |\n| Rail Cleat | 2 | 1944 x 80 |\n| End Cleat | 2 | 644 x 43 |\n| Seat Deck | 1 | 1944 x 804 |\n| Back Board | 1 | 1944 x 405 |\n| Back Rib | 2 | 405 x 77 |\n\nCut files: the Gcode atom writes Maslow G-code for each sheet (1/4 in bit, 3 passes). The Export atom writes the nested layout as SVG (96 dpi) for other CAM software. Plywood used for pricing: Baird Brothers 3/4 in Baltic birch, 48 x 96 in, $91.59 per sheet.\n\n## Purchased parts\nThe bill of materials lists every purchased part with a source and price (checked December 2026, about $506 before plywood, shipping and tax): four 10 in tapered legs with top plates, two pivot sets (5/16-18 x 2 in carriage bolt, washer, nylon lock nut), a 1-1/4 in oak dowel for the two stop knobs, brass #10 oval-head screws for the brackets, #8 wood screws, wood glue, HD36 foam (a 4 in half sheet makes the three 25-1/2 x 34 in seat cushions, a 2 in half sheet the back), Dacron wrap, 8 yards of 54 in upholstery fabric, three zippers and staples.\n\n## Assembly\n1. Glue and screw the rail cleats inside the front and back rails and the end cleats inside the end panels. Screw the rails between the end panels, then glue and screw the deck onto the cleats.\n2. Laminate each armrest from two layers, round the edges, and glue and screw it onto its bracket's arm. Stain the brackets, armrests and knobs walnut. Finish everything with clear lacquer.\n3. Screw each back rib to the inside of its bracket with three brass oval-head screws through the bracket's holes, then screw the back board between the ribs. Wrap the board in foam and Dacron and staple the fabric to it.\n4. Bolt each bracket to the outside of its end panel: carriage bolt through the pivot holes, washer and nylon lock nut inside. Tighten until snug but still free to turn.\n5. Cut two 24 mm knobs from the dowel and screw them to the end panels from inside through the knob holes. The brackets rest on them when sitting.\n6. Screw the leg plates under the rail cleats, using the plates' straight holes (the original legs splay only about 5 degrees).\n\nNotes: the purchased legs are round 10 in tapers; the model shows the photographed square-tapered legs, about 10.4 in long, so the seat sits about 6 mm lower with the purchased legs (lower the bed stop accordingly). When sitting, the back cushion rests about 18 mm into the seat cushion, as the foam compresses. The cushion edges are rounded 20 mm, so the bed has shallow creases where the cushions meet. The hidden cleats, deck, back board and ribs are this CNC version's structure; the original probably had a sprung seat.",
       "global": true
     },
     {
@@ -5314,8 +5314,8 @@
       "allAtoms": [
         {
           "atomType": "Import",
-          "x": 0.33,
-          "y": 0.6403,
+          "x": 0.3353,
+          "y": 0.6532,
           "uniqueID": "id-10",
           "fileName": "IMG_1721.PNG",
           "name": "Import",
@@ -5440,15 +5440,15 @@
                   "ioValues": [
                     {
                       "name": "X_Length",
-                      "ioValue": 428.9
+                      "ioValue": 436.6
                     },
                     {
                       "name": "Y_Length",
-                      "ioValue": 116.2
+                      "ioValue": 112.6
                     },
                     {
                       "name": "Radius",
-                      "ioValue": 30
+                      "ioValue": 20
                     }
                   ],
                   "topLevel": false,
@@ -5497,15 +5497,15 @@
                       "ioValues": [
                         {
                           "name": "width",
-                          "ioValue": 428.9
+                          "ioValue": 436.6
                         },
                         {
                           "name": "height",
-                          "ioValue": 116.2
+                          "ioValue": 112.6
                         },
                         {
                           "name": "cornerRadius",
-                          "ioValue": 30
+                          "ioValue": 20
                         }
                       ],
                       "interpreterVersion": 1,
@@ -5566,7 +5566,7 @@
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 66.2
+                      "ioValue": 66.1
                     }
                   ]
                 },
@@ -5582,11 +5582,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 355.83
+                      "ioValue": 352.64
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 412.76
+                      "ioValue": 409.99
                     },
                     {
                       "name": "zDist",
@@ -5936,7 +5936,7 @@
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 66.2
+                      "ioValue": 66.1
                     }
                   ]
                 },
@@ -5952,11 +5952,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 365.02
+                      "ioValue": 365.74
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 410.07
+                      "ioValue": 409.43
                     },
                     {
                       "name": "zDist",
@@ -6258,7 +6258,7 @@
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 66.2
+                      "ioValue": 66.1
                     }
                   ]
                 },
@@ -6274,11 +6274,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 365.02
+                      "ioValue": 365.74
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 410.07
+                      "ioValue": 409.43
                     },
                     {
                       "name": "zDist",
@@ -8775,11 +8775,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 103.45
+                      "ioValue": 107.52
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 445.57
+                      "ioValue": 444.2
                     },
                     {
                       "name": "zDist",

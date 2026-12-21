@@ -10,7 +10,7 @@
 |#10 x 1-1/4 in slotted oval-head wood screw, brass (bracket to back rib)|6|$4.08|https://boltdepot.com/Product-Details?product=4229|
 |Upholstery fabric, green houndstooth, 54 in wide (Regal R-Chelsea Fern), yards|8|$220.25|https://fabricwarehouse.com/houndstooth-in-green-and-white-r-chelsea-fern-upholstery-fabric-regal-fabrics-brand-54-inch-wide-by-the-yard|
 |36 in brass upholstery zipper, YKK #4.5 closed end|3|$14.97|https://hartsfabric.com/36-brass-upholstery-zipper|
-|4 in HD36 high-density foam, seat cushion 25-1/2 x 33-1/4 in (cut 3 from one 82 x 36 x 4 in half sheet)|3|$81.00|https://www.foambymail.com/product/hd36-high-quality-foam.html|
+|4 in HD36 high-density foam, seat cushion 25-1/2 x 34 in (cut 3 from one 82 x 36 x 4 in half sheet)|3|$81.00|https://www.foambymail.com/product/hd36-high-quality-foam.html|
 |2 in HD36 high-density foam half sheet 82 x 36 in (cut two 78 x 17 in back layers)|1|$40.99|https://www.foambymail.com/product/hd36-high-quality-foam.html|
 |Polyester fiberfill (Dacron wrap), 1 in thick, 60 in wide, feet|18|$34.92|https://www.foambymail.com/product/polyester-fiberfill.html|
 |10 in mid-century tapered hardwood leg, unfinished (American Pro Decor 5APD11612, sold as a 4-pack)|4|$61.72|https://www.homedepot.com/p/American-Pro-Decor-10-in-x-2-1-8-in-Mid-Century-Unfinished-Hardwood-Round-Taper-Leg-4-Pack-5APD11612/320191001|
